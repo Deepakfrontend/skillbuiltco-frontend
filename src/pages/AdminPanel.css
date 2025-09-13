@@ -1,0 +1,103 @@
+/* Admin Panel */
+.admin-panel {
+  min-height: 100vh;
+}
+
+.admin-section {
+  padding: 80px 0;
+  min-height: 80vh;
+}
+
+.admin-container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.login-form,
+.upload-form {
+  background-color: #f8f9fa;
+  padding: 3rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-form h2,
+.upload-form h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #000;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #000;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #000;
+}
+
+.admin-button {
+  width: 100%;
+  background-color: #000;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-bottom: 1rem;
+}
+
+.admin-button:hover {
+  background-color: #333;
+}
+
+.admin-button.secondary {
+  background-color: #666;
+}
+
+.admin-button.secondary:hover {
+  background-color: #888;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .admin-section {
+    padding: 60px 0;
+  }
+
+  .login-form,
+  .upload-form {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-form,
+  .upload-form {
+    padding: 1.5rem;
+  }
+}

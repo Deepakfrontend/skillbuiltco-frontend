@@ -1,0 +1,59 @@
+/* Category Page */
+.category-page {
+  min-height: 100vh;
+}
+
+/* Category Header */
+.category-header {
+  background-color: #f8f9fa;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.category-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #000;
+}
+
+.category-header p {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Videos Section */
+.videos-section {
+  padding: 60px 0;
+}
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .category-header {
+    padding: 40px 0;
+  }
+
+  .category-header h1 {
+    font-size: 2rem;
+  }
+
+  .videos-section {
+    padding: 40px 0;
+  }
+
+  .videos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-header h1 {
+    font-size: 1.8rem;
+  }
+}
